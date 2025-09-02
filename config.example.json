@@ -1,0 +1,11 @@
+{
+    "api_key": "YOUR_API_KEY",
+    "api_url": "http://api.inoprex.com/server.php",
+    "serial_port": "/dev/ttyACM0",
+    "serial_baudrate": 9600,
+    "gpio_relay_pin": 17,
+    "hx711_dout_pin": 5,
+    "hx711_sck_pin": 6,
+    "hx711_reference_unit": -441,
+    "weight_threshold": 4000
+}
